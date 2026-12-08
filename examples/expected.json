@@ -1,0 +1,16 @@
+{
+  "received": [
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "peak_buffer": 2,
+  "source_waited": true,
+  "retries": [
+    11
+  ],
+  "buffer_remaining": 0,
+  "stream_complete": true
+}
